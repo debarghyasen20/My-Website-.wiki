@@ -624,7 +624,7 @@
             <h1 class="designation">IT Fresher</h1>
             <p class="tagline"></p>
             <div class="banner-right ">
-                <img src='c:\Users\91842\Downloads\IMG_20230805_130958_639.webp' width=' 200 ' height='160 ' border='5 '>
+                <img src='c:\Users\91842\Downloads\IMG_20230805_130958_639.webp'! width=' 200 ' height='160 ' border='5 '>
             </div>
     </section>
     <!-- .banner -->
